@@ -81,6 +81,7 @@
         "beyondcode/laravel-dump-server": "^1.9",
         "brianium/paratest": "^7.1",
         "fakerphp/faker": "^1.9.1",
+        "laravel/sail": "^1.70",
         "mockery/mockery": "^1.4.4",
         "nunomaduro/collision": "^7.0",
         "phpunit/phpunit": "10.5.30",
